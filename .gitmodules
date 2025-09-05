@@ -1,0 +1,3 @@
+[submodule "coloc-backend"]
+	path = coloc-backend
+	url = ./coloc-backend
